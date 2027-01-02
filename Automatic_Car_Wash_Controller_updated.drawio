@@ -85,15 +85,13 @@
         <mxCell id="dur_label_5" parent="le-EZPIs2ONrWJNGOI6b-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#222222;fontFamily=Helvetica;fontSize=19;align=center;fontStyle=1;labelBackgroundColor=#ffffff;rounded=0;" value="T&lt;sub&gt;dry&lt;/sub&gt;" vertex="1">
           <mxGeometry height="38" width="98" x="1376" y="1056" as="geometry" />
         </mxCell>
-        <mxCell id="target_register" parent="le-EZPIs2ONrWJNGOI6b-1" style="html=1;whiteSpace=wrap;strokeColor=#222222;fontColor=#222222;strokeWidth=2;fontFamily=Helvetica;rounded=0;fillColor=#ffffff;fontSize=24;" value="&lt;b&gt;Register&lt;/b&gt;&lt;br&gt;S&lt;sub&gt;t&lt;/sub&gt;" vertex="1">
-          <mxGeometry height="100" width="180" x="1173" y="1396" as="geometry" />
-        </mxCell>
-        <mxCell id="mux_to_st" edge="1" parent="le-EZPIs2ONrWJNGOI6b-1" source="duration_mux" style="edgeStyle=none;html=1;rounded=0;strokeWidth=6;strokeColor=#222222;endArrow=block;endFill=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.979;exitY=0.479;exitDx=0;exitDy=0;exitPerimeter=0;flowAnimation=0;flowAnimationType=dot;flowAnimationDuration=3000;flowAnimationSize=15;flowAnimationLoop=0;" target="target_register" value="">
-          <mxGeometry relative="1" x="0.0769" as="geometry">
+        <mxCell id="mux_to_st" edge="1" parent="le-EZPIs2ONrWJNGOI6b-1" source="duration_mux" style="edgeStyle=none;html=1;rounded=0;strokeWidth=6;strokeColor=#222222;endArrow=block;endFill=1;exitX=0.979;exitY=0.479;exitDx=0;exitDy=0;exitPerimeter=0;flowAnimation=0;flowAnimationType=dot;flowAnimationDuration=3000;flowAnimationSize=15;flowAnimationLoop=0;" target="comparator" value="">
+          <mxGeometry relative="1" x="-0.5106" as="geometry">
             <Array as="points">
               <mxPoint x="1129.8600000000001" y="1300" />
-              <mxPoint x="1263" y="1300" />
+              <mxPoint x="1406" y="1300" />
             </Array>
+            <mxPoint x="1263" y="1396" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="count_register" parent="le-EZPIs2ONrWJNGOI6b-1" style="html=1;whiteSpace=wrap;strokeColor=#222222;fontColor=#222222;strokeWidth=2;fontFamily=Helvetica;rounded=0;fillColor=#ffffff;fontSize=25;" value="&lt;b&gt;Register&lt;/b&gt;&lt;br&gt;C" vertex="1">
@@ -169,15 +167,6 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="802" y="1660" as="sourcePoint" />
             <mxPoint x="826" y="1660" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e35sIjGA10aw0haFhf8u-13" edge="1" parent="le-EZPIs2ONrWJNGOI6b-1" style="edgeStyle=none;html=1;rounded=0;strokeWidth=7;strokeColor=#FF0000;endArrow=block;endFill=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" value="">
-          <mxGeometry relative="1" x="0.3263" as="geometry">
-            <Array as="points">
-              <mxPoint x="1325" y="1540" />
-            </Array>
-            <mxPoint x="1325" y="1500" as="sourcePoint" />
-            <mxPoint x="1325" y="1595" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e35sIjGA10aw0haFhf8u-14" parent="le-EZPIs2ONrWJNGOI6b-1" style="html=1;whiteSpace=wrap;strokeColor=#222222;fontColor=#222222;strokeWidth=2;fontFamily=Helvetica;rounded=0;fillColor=#ffffff;fontSize=28;" value="&lt;b&gt;7-SEGMENT AND ANODE&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;DECODER&lt;/b&gt;&lt;/div&gt;" vertex="1">
